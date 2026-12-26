@@ -1,6 +1,6 @@
 /* ==========================================================================
-   SINH HỌC OLYMPIAD STUDIO v3.5 — GLOBAL WORLD ARCHIVE & PRECISION SVG EDITION
-   32 Core Topics (128 Problems & 128 5-Stage SVG Virtual Labs) • 12 Exam Sets
+   SINH HỌC OLYMPIAD STUDIO v6.0 — GLOBAL WORLD ARCHIVE & PRECISION SVG EDITION
+   52 Core Topics (208 Problems & 208 5-Stage SVG Virtual Labs) • 20 Exam Sets
    8 Global Traditions • 20 World Organizations & Open Archives •
    20 Classic Textbooks • 22 International Biology Competitions
    ========================================================================== */
@@ -93,8 +93,13 @@ window.SUBJECT_SYLLABUS_BLUEPRINT = [
   { id: 105, grade: 1, domain: 'anim', rank: 6, vizId: 'bio_105_circul', traditions: ['vn', 'asia'], shortTitle: 'Chu Kỳ Tim, Lưu Lượng Tim (Q = f × Vs) & Trao Đổi Khí Phế Nang' },
   { id: 106, grade: 1, domain: 'eco', rank: 7, vizId: 'bio_106_foodweb', traditions: ['uk_eu', 'vn'], shortTitle: 'Lưới Thức Ăn, Bậc Dinh Dưỡng & Khuếch Đại Sinh Học Độc Tố' },
   { id: 108, grade: 1, domain: 'eco', rank: 8, vizId: 'bio_108_quadrat', traditions: ['uk_eu', 'asia', 'eu_cont'], shortTitle: 'Lấy Mẫu Ô Tiêu Chuẩn (Quadrat), Đường Cong Loài – Diện Tích & Khóa Lưỡng Phân' },
+  { id: 109, grade: 1, domain: 'cell', rank: 9, vizId: 'bio_109_microbe_phage', traditions: ['uk_eu', 'asia', 'vn'], shortTitle: 'Vi Khuẩn – Thực Khuẩn Thể T₄, Phân Đôi Nhân Sơ (2ⁿ), Thanh Trùng Pasteur & Vòng Vô Khuẩn' },
+  { id: 110, grade: 1, domain: 'plant', rank: 10, vizId: 'bio_110_seed_xylem', traditions: ['vn', 'eu_cont', 'asia'], shortTitle: 'Hô Hấp Hạt Nảy Mầm, Áp Suất Rễ Đẩy Nhựa Nguyên, Mao Dẫn Mạch Gỗ & Vòng Gỗ Hàng Năm' },
+  { id: 111, grade: 1, domain: 'anim', rank: 11, vizId: 'bio_111_digest_thermo', traditions: ['vn', 'uk_eu', 'asia'], shortTitle: 'Enzyme Tiêu Hóa Amylase – Pepsin, Nhung Mao Ruột Non, Khẩu Phần Khoáng & Cân Bằng Nhiệt' },
+  { id: 112, grade: 1, domain: 'gen', rank: 12, vizId: 'bio_112_sex_chrom_twins', traditions: ['vn', 'us', 'uk_eu'], shortTitle: 'Nhiễm Sắc Thể Giới Tính (XY, XO, ZW), Chỉ Số Nguyên Phân & Quy Tắc Sinh Đôi Weinberg' },
+  { id: 113, grade: 1, domain: 'eco', rank: 13, vizId: 'bio_113_simpson_carbon', traditions: ['uk_eu', 'eu_cont', 'asia'], shortTitle: 'Chỉ Số Đa Dạng Simpson D, Bể Chứa Cacbon Rừng Ngập Mặn & Làm Mát Tiểu Khí Hậu Đô Thị' },
 
-  /* CẤP 2 (L8–9): Phân bào NST → Nhân đôi ¹⁵N/¹⁴N & Dịch mã → Lệch bội → Tương tác gen → Phả hệ cơ bản → Potometer & Thương số hô hấp RQ → Nhóm máu ABO–Rh & Phản xạ → Tháp năng lượng 10% */
+  /* CẤP 2 (L8–9): Phân bào NST → Nhân đôi ¹⁵N/¹⁴N & Dịch mã → Lệch bội → Tương tác gen → Phả hệ cơ bản → Potometer & Thương số hô hấp RQ → Nhóm máu ABO–Rh & Phản xạ → Tháp năng lượng 10% + 7 CĐ mở rộng v6.0 */
   { id: 201, grade: 2, domain: 'cell', rank: 1, vizId: 'bio_201_mitomeio', traditions: ['vn', 'asia'], shortTitle: 'Động Học Số NST, Cromatit & Hàm Lượng ADN Qua Nguyên Phân – Giảm Phân' },
   { id: 202, grade: 2, domain: 'mol', rank: 2, vizId: 'bio_202_replictx', traditions: ['vn', 'us'], shortTitle: 'Nhân Đôi ADN Bán Bảo Toàn (¹⁵N/¹⁴N), Dịch Mã Polysome & Đột Biến Điểm' },
   { id: 203, grade: 2, domain: 'mol', rank: 3, vizId: 'bio_203_aneuploid', traditions: ['vn', 'ru_eu'], shortTitle: 'Đột Biến Lệch Bội & Không Phân Ly NST Ở Giảm Phân I vs. Giảm Phân II' },
@@ -103,8 +108,15 @@ window.SUBJECT_SYLLABUS_BLUEPRINT = [
   { id: 207, grade: 2, domain: 'plant', rank: 6, vizId: 'bio_207_potomrq', traditions: ['asia', 'eu_cont', 'vn'], shortTitle: 'Đo Thoát Hơi Nước Bằng Khí Kế Potometer, Quang Hợp Thực & Thương Số Hô Hấp (RQ)' },
   { id: 208, grade: 2, domain: 'anim', rank: 7, vizId: 'bio_208_aborh', traditions: ['vn', 'us', 'ru_eu'], shortTitle: 'Di Truyền – Miễn Dịch Nhóm Máu ABO – Rh, Cung Phản Xạ & Điều Hòa Đường Huyết' },
   { id: 206, grade: 2, domain: 'eco', rank: 8, vizId: 'bio_206_energy10', traditions: ['vn', 'uk_eu'], shortTitle: 'Tháp Năng Lượng Sinh Thái, Hiệu Suất Sinh Thái 10% & Chu Trình Cacbon – Nitơ' },
+  { id: 209, grade: 2, domain: 'mol', rank: 9, vizId: 'bio_209_splicing_tx', traditions: ['vn', 'us', 'asia'], shortTitle: 'Cắt Nối Thay Thế Intron – Exon (Alternative Splicing), Chi Phí ATP Dịch Mã & Trượt Polysome' },
+  { id: 210, grade: 2, domain: 'mol', rank: 10, vizId: 'bio_210_chrom_polyploid', traditions: ['vn', 'ru_eu', 'asia'], shortTitle: 'Đột Biến Cấu Trúc NST (Chuyển Đoạn Robertsonian, Đảo Đoạn) & Đa Bội Hóa Tứ Bội 4n' },
+  { id: 211, grade: 2, domain: 'gen', rank: 11, vizId: 'bio_211_mendel_multigene', traditions: ['vn', 'ru_eu', 'us'], shortTitle: 'Lai Đa Tính Trạng Mendel, Quy Tắc Nhân Xác Suất Độc Lập & Xác Suất Có Điều Kiện Kiểu Hình' },
+  { id: 212, grade: 2, domain: 'gen', rank: 12, vizId: 'bio_212_cytoplasmic_cms', traditions: ['vn', 'asia', 'eu_cont'], shortTitle: 'Bất Thụ Đực Tế Bào Chất (CMS), Phân Ly Lục Lạp Ngẫu Nhiên, Đột Biến mtDNA & Hiệu Ứng Dòng Mẹ' },
+  { id: 213, grade: 2, domain: 'plant', rank: 13, vizId: 'bio_213_npk_rhizobium', traditions: ['vn', 'eu_cont', 'asia'], shortTitle: 'Cố Định Đạm Nốt Sần Rhizobium (16 ATP/N₂), Phân Bón NPK, Thủy Canh Hoagland & Định Luật Liebig' },
+  { id: 214, grade: 2, domain: 'anim', rank: 14, vizId: 'bio_214_spirometry_vaccine', traditions: ['vn', 'us', 'asia'], shortTitle: 'Hô Hấp Ký Phổi (Dung Tích Sống VC, Thông Khí Phế Nang) & Miễn Dịch Cộng Đồng – Bán Hủy IgG' },
+  { id: 215, grade: 2, domain: 'eco', rank: 15, vizId: 'bio_215_npp_succession', traditions: ['uk_eu', 'us', 'vn'], shortTitle: 'Chai Sáng – Chai Tối Đo GPP/NPP Thủy Vực, Hiệu Suất Sinh Trưởng NPE & Diễn Thế Sinh Thái' },
 
-  /* CẤP 3 (L10–11): Enzyme Michaelis–Menten → Sinh trưởng vi sinh CFU/Chemostat → Operon Lac/Trp → Bản đồ gen 3 điểm → Kiểm định Chi-bình phương χ² → Thế nước & C₃–C₄–CAM → Điện thế màng & Bohr O₂–Hb → Logistic & Lincoln–Petersen */
+  /* CẤP 3 (L10–11): Enzyme Michaelis–Menten → Sinh trưởng vi sinh CFU/Chemostat → Operon Lac/Trp → Bản đồ gen 3 điểm → Kiểm định Chi-bình phương χ² → Thế nước & C₃–C₄–CAM → Điện thế màng & Bohr O₂–Hb → Logistic & Lincoln–Petersen + 4 CĐ mở rộng v6.0 */
   { id: 301, grade: 3, domain: 'cell', rank: 1, vizId: 'bio_301_michaelis', traditions: ['us', 'uk_eu', 'vn'], shortTitle: 'Động Học Enzyme Michaelis–Menten (Km, Vmax) & Chất Ức Chế Cạnh Tranh' },
   { id: 307, grade: 3, domain: 'cell', rank: 2, vizId: 'bio_307_microcfu', traditions: ['us', 'asia', 'vn'], shortTitle: 'Sinh Trưởng Vi Sinh Vật (N = N₀·2ⁿ, Pha Lag–Log), Đếm Khuẩn Lạc CFU/mL & Chemostat' },
   { id: 302, grade: 3, domain: 'mol', rank: 3, vizId: 'bio_302_operon', traditions: ['us', 'vn', 'intl'], shortTitle: 'Điều Hòa Operon Lac (Đột Biến I⁻, Oᶜ, P⁻, Thể Lưỡng Bội Từng Phần F\')' },
@@ -113,8 +125,12 @@ window.SUBJECT_SYLLABUS_BLUEPRINT = [
   { id: 304, grade: 3, domain: 'plant', rank: 6, vizId: 'bio_304_c3c4cam', traditions: ['vn', 'asia', 'us'], shortTitle: 'Thế Nước Tế Bào (Ψ = Ψs + Ψp), Quang Hợp C₃ – C₄ – CAM & Điểm Bù CO₂' },
   { id: 305, grade: 3, domain: 'anim', rank: 7, vizId: 'bio_305_actionpot', traditions: ['us', 'vn', 'intl'], shortTitle: 'Điện Thế Hoạt Động Thần Kinh & Đường Cong Phân Ly O₂–Hb (Hiệu Ứng Bohr)' },
   { id: 306, grade: 3, domain: 'eco', rank: 8, vizId: 'bio_306_popgrowth', traditions: ['uk_eu', 'us', 'vn'], shortTitle: 'Tăng Trưởng Quần Thể Logistic (K, r) & Bắt – Đánh Dấu – Thả Lại Lincoln–Petersen' },
+  { id: 309, grade: 3, domain: 'cell', rank: 9, vizId: 'bio_309_beer_chromatog', traditions: ['us', 'uk_eu', 'intl'], shortTitle: 'Quang Phổ Hấp Phụ Beer–Lambert (A = εℓC, NADH 340 nm), Sắc Ký Sắc Tố Rf & Độ Tinh Khiết A₂₆₀' },
+  { id: 310, grade: 3, domain: 'mol', rank: 10, vizId: 'bio_310_trp_sanger', traditions: ['us', 'intl', 'vn'], shortTitle: 'Operon Tryptophan (Ức Chế × Attenuation), Giải Trình Tự Sanger ddNTP, Bisulfit CpG & In Vết Igf2' },
+  { id: 311, grade: 3, domain: 'anim', rank: 11, vizId: 'bio_311_nernst_sarcomere', traditions: ['us', 'intl', 'vn'], shortTitle: 'Phương Trình Nernst & Goldman–Hodgkin–Katz (GHK), Cộng Gộp EPSP–IPSP & Co Cơ Sarcomere' },
+  { id: 312, grade: 3, domain: 'eco', rank: 12, vizId: 'bio_312_lotka_island', traditions: ['uk_eu', 'us', 'intl'], shortTitle: 'Cạnh Tranh Lotka–Volterra, Đảo Sinh Địa Lý MacArthur–Wilson & Bảng Sống Thủy Sinh R₀ / G' },
 
-  /* CẤP 4 (L11–12): Hóa thẩm ATP → PCR & Bản đồ enzyme cắt → RT-qPCR, CRISPR–Cas9 & ELISA → Hardy–Weinberg & Chọn lọc → Phả hệ kép có hoán vị → Dòng khối Münch & Phytochrome → Thanh thải thận Clearance → Cây chủng loại Parsimony & Shannon H' */
+  /* CẤP 4 (L11–12): Hóa thẩm ATP → PCR & Bản đồ enzyme cắt → RT-qPCR, CRISPR–Cas9 & ELISA → Hardy–Weinberg & Chọn lọc → Phả hệ kép có hoán vị → Dòng khối Münch & Phytochrome → Thanh thải thận Clearance → Cây chủng loại Parsimony & Shannon H' + 4 CĐ mở rộng v6.0 */
   { id: 401, grade: 4, domain: 'cell', rank: 1, vizId: 'bio_401_atpchemi', traditions: ['us', 'intl'], shortTitle: 'Hóa Thẩm Mitchell, Chuỗi Truyền Electron Hô Hấp & Chất Tháo Ghép DNP' },
   { id: 402, grade: 4, domain: 'mol', rank: 2, vizId: 'bio_402_pcrgel', traditions: ['us', 'uk_eu', 'intl'], shortTitle: 'Khuếch Đại PCR, Bản Đồ Cắt Enzyme Giới Hạn & Điện Di Gel Agarose' },
   { id: 407, grade: 4, domain: 'mol', rank: 3, vizId: 'bio_407_qpcrelisa', traditions: ['intl', 'us', 'asia'], shortTitle: 'Định Lượng Biểu Hiện Gen RT-qPCR (2⁻ΔΔCt), Thiết Kế PAM CRISPR–Cas9 & Miễn Dịch ELISA' },
@@ -122,7 +138,11 @@ window.SUBJECT_SYLLABUS_BLUEPRINT = [
   { id: 405, grade: 4, domain: 'gen', rank: 5, vizId: 'bio_405_complexped', traditions: ['vn', 'intl'], shortTitle: 'Phả Hệ Hai Bệnh Kết Hợp (Có Hoán Vị Trên X) & Xác Suất Hậu Nghiệm' },
   { id: 408, grade: 4, domain: 'plant', rank: 6, vizId: 'bio_408_phytomunch', traditions: ['intl', 'eu_cont', 'ru_eu', 'vn'], shortTitle: 'Dòng Khối Mạch Rây Münch, Quang Chu Kỳ Phytochrome (Pr ⇌ Pfr), Hormone & Tắc Mạch Gỗ' },
   { id: 404, grade: 4, domain: 'anim', rank: 7, vizId: 'bio_404_renal', traditions: ['vn', 'us', 'intl'], shortTitle: 'Hệ Số Thanh Thải Thận (Clearance Inulin/PAH) & Nội Tiết Phản Hồi Âm' },
-  { id: 406, grade: 4, domain: 'eco', rank: 8, vizId: 'bio_406_phylo', traditions: ['uk_eu', 'us', 'latam', 'intl'], shortTitle: 'Cây Phát Sinh Chủng Loại Tối Tiết Kiệm (Parsimony) & Đa Dạng Shannon H\'' }
+  { id: 406, grade: 4, domain: 'eco', rank: 8, vizId: 'bio_406_phylo', traditions: ['uk_eu', 'us', 'latam', 'intl'], shortTitle: 'Cây Phát Sinh Chủng Loại Tối Tiết Kiệm (Parsimony) & Đa Dạng Shannon H\'' },
+  { id: 409, grade: 4, domain: 'cell', rank: 9, vizId: 'bio_409_allosteric_redox', traditions: ['us', 'intl', 'vn'], shortTitle: 'Động Học Enzyme Dị Lập Thể Hill, Ức Chế Phi Cạnh Tranh, Thế Khử ΔG°\' = −nFΔE°\' & Hằng Số kcat' },
+  { id: 410, grade: 4, domain: 'gen', rank: 10, vizId: 'bio_410_wright_qtl_ld', traditions: ['us', 'intl', 'vn'], shortTitle: 'Hệ Số Cận Huyết Wright F, Nguy Cơ Bệnh Lặn Nội Phối, Chọn Giống R = h²S & Mất Cân Bằng Liên Kết LD' },
+  { id: 411, grade: 4, domain: 'anim', rank: 11, vizId: 'bio_411_bicarb_starling', traditions: ['us', 'intl', 'vn'], shortTitle: 'Đệm Bicarbonat Máu Henderson–Hasselbalch, Áp Suất Lọc Mao Mạch Starling, ECG & Nguyên Lý Fick' },
+  { id: 412, grade: 4, domain: 'mol', rank: 12, vizId: 'bio_412_bioinfo_clock', traditions: ['intl', 'us', 'uk_eu'], shortTitle: 'Tin Sinh Học IBO: Gióng Hàng Needleman–Wunsch, Đồng Hồ Phân Tử Jukes–Cantor & Khung Đọc ORF' }
 ];
 
 window.CURRICULUM_TAXONOMY_V15 = {};
